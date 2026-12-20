@@ -24,24 +24,24 @@ Every flagship product ships with its own live site, privacy policy, and Discord
 
 ### Open-Source Products
 
-| Product | What it does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **CryptoX** | Classical ciphers, LSB image steganography, secure generators, and trivia. | Kotlin · Android · Web | [Play Store](https://play.google.com/store/apps/details?id=com.omar.cryptox&hl=en) · [Web](https://cryptox-x.vercel.app/) · [Demo](https://youtu.be/sdryW-rBB_4) · [Repo](https://github.com/TryOmar/CryptoX) · [Discord](https://discord.gg/p7ccrzb8jM) |
-| **Pray Then Play** | Salah first, gaming second. Tracks prayer times alongside match durations. | Flutter · Android · Windows | [Web](https://pray-then-play.vercel.app/) · [Releases](https://github.com/TryOmar/pray-then-play/releases) · [Repo](https://github.com/TryOmar/pray-then-play) · [Discord](https://discord.gg/mXbwVSAqq2) |
-| **SpeakTip** | Real-time English speaking coach in an offline browser studio and Windows desktop app. | TypeScript · Next.js · Python · Whisper | [Web](https://speaktip.vercel.app/) · [Repo](https://github.com/TryOmar/speaktip) · [Discord](https://discord.gg/g299X7QjFk) |
-| **Listenify** | Real-time speech transcription PWA with AI-assisted language learning tools. | TypeScript · React · Vite | [Web](https://listenify-live.vercel.app/) · [Repo](https://github.com/TryOmar/Listenify) · [Discord](https://discord.gg/c3pxrhTCAB) |
-| **Quick Blur for Netflix** | One-key privacy blur, subtitle hide, and solid dark cover for Netflix. | TypeScript · WXT · React · Userscript | [Web](https://tryomar.github.io/netflix-quick-blur/) · [Repo](https://github.com/TryOmar/netflix-quick-blur) · [Discord](https://discord.gg/W6Q5bJ4rGz) |
-| **ShadowSpeak** | Arabic (RTL) and English (LTR) pronunciation shadowing with in-browser recording. | JavaScript · Web Speech API | [Web](https://tryomar.github.io/ShadowSpeak/) · [Repo](https://github.com/TryOmar/ShadowSpeak) · [Discord](https://discord.gg/tcbEqssNUd) |
-| **Focus Blur** | Fast, 100% local browser photo editor for selective background blur and censoring. | JavaScript · Canvas | [Web](https://focusblur.vercel.app/) · [Repo](https://github.com/TryOmar/Focus-Blur) |
-| **Falcon Mod** | Minecraft 1.20.x Fabric mod automating Box PvP shops, trading, and inventory sorting. | Java · Fabric · Gradle | [Releases](https://github.com/TryOmar/falcon-mod/releases) · [Repo](https://github.com/TryOmar/falcon-mod) · [Discord](https://discord.gg/ksEzkxmXeK) |
-| **Insults Bot** | Discord bot detecting English and Arabic insults with blame logs and leaderboards. | TypeScript · Prisma · Discord.js | [Repo](https://github.com/TryOmar/Insults) · [Discord](https://discord.gg/GFMFzn8BxY) |
+| Product | What it does | Web | Store / Release | Code | Discord |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **CryptoX** | Classical ciphers, LSB image steganography, secure generators, and trivia.<br><sub>Kotlin · Android · Web · [YouTube Demo](https://youtu.be/sdryW-rBB_4)</sub> | [Live](https://cryptox-x.vercel.app/) | [Play Store](https://play.google.com/store/apps/details?id=com.omar.cryptox&hl=en) | [Repo](https://github.com/TryOmar/CryptoX) | [Join](https://discord.gg/p7ccrzb8jM) |
+| **Pray Then Play** | Salah first, gaming second. Tracks prayer times alongside match durations.<br><sub>Flutter · Android · Windows</sub> | [Live](https://pray-then-play.vercel.app/) | [Releases](https://github.com/TryOmar/pray-then-play/releases) | [Repo](https://github.com/TryOmar/pray-then-play) | [Join](https://discord.gg/mXbwVSAqq2) |
+| **SpeakTip** | Real-time English speaking coach in an offline browser studio and Windows desktop app.<br><sub>TypeScript · Next.js · Python · Whisper</sub> | [Live](https://speaktip.vercel.app/) | - | [Repo](https://github.com/TryOmar/speaktip) | [Join](https://discord.gg/g299X7QjFk) |
+| **Listenify** | Real-time speech transcription PWA with AI-assisted language learning tools.<br><sub>TypeScript · React · Vite</sub> | [Live](https://listenify-live.vercel.app/) | - | [Repo](https://github.com/TryOmar/Listenify) | [Join](https://discord.gg/c3pxrhTCAB) |
+| **Quick Blur for Netflix** | One-key privacy blur, subtitle hide, and solid dark cover for Netflix.<br><sub>TypeScript · WXT · React · Userscript</sub> | [Live](https://tryomar.github.io/netflix-quick-blur/) | [Releases](https://github.com/TryOmar/netflix-quick-blur/releases) | [Repo](https://github.com/TryOmar/netflix-quick-blur) | [Join](https://discord.gg/W6Q5bJ4rGz) |
+| **ShadowSpeak** | Arabic (RTL) and English (LTR) pronunciation shadowing with in-browser recording.<br><sub>JavaScript · Web Speech API</sub> | [Live](https://tryomar.github.io/ShadowSpeak/) | - | [Repo](https://github.com/TryOmar/ShadowSpeak) | [Join](https://discord.gg/tcbEqssNUd) |
+| **Focus Blur** | Fast, 100% local browser photo editor for selective background blur and censoring.<br><sub>JavaScript · Canvas</sub> | [Live](https://focusblur.vercel.app/) | - | [Repo](https://github.com/TryOmar/Focus-Blur) | - |
+| **Falcon Mod** | Minecraft 1.20.x Fabric mod automating Box PvP shops, trading, and inventory sorting.<br><sub>Java · Fabric · Gradle</sub> | - | [Releases](https://github.com/TryOmar/falcon-mod/releases) | [Repo](https://github.com/TryOmar/falcon-mod) | [Join](https://discord.gg/ksEzkxmXeK) |
+| **Insults Bot** | Discord bot detecting English and Arabic insults with blame logs and leaderboards.<br><sub>TypeScript · Prisma · Discord.js</sub> | - | - | [Repo](https://github.com/TryOmar/Insults) | [Join](https://discord.gg/GFMFzn8BxY) |
 
 ### Live Store Products (Source Private)
 
-| Product | What it does | Platform | Links |
-| :--- | :--- | :--- | :--- |
-| **ClickVocab** | Click any YouTube or Netflix subtitle word for contextual meanings, Arabic translations, and flashcards. | Chrome Extension · Web | [Chrome Web Store](https://chromewebstore.google.com/detail/keplpagffnnnehjecnbjbomglcakgfka) · [Web](https://clickvocab.vercel.app/) · [Discord](https://discord.gg/KfbcJvvcwR) |
-| **Chess Speed** | Timed piece-speed drills, puzzle trainer, opening sets, and Lichess sync for bullet and blitz. | Android · Web | [Play Store](https://play.google.com/store/apps/details?id=bullet.chess.trainer&hl=en) · [Web](https://chess-speed-web.vercel.app/) · [Discord](https://discord.gg/hDCtJea8ee) |
+| Product | What it does | Web | Store | Discord |
+| :--- | :--- | :---: | :---: | :---: |
+| **ClickVocab** | Click any YouTube or Netflix subtitle word for contextual meanings, Arabic translations, and flashcards.<br><sub>Chrome Extension · Web</sub> | [Live](https://clickvocab.vercel.app/) | [Chrome Store](https://chromewebstore.google.com/detail/keplpagffnnnehjecnbjbomglcakgfka) | [Join](https://discord.gg/KfbcJvvcwR) |
+| **Chess Speed** | Timed piece-speed drills, puzzle trainer, opening sets, and Lichess sync for bullet and blitz.<br><sub>Android · Web</sub> | [Live](https://chess-speed-web.vercel.app/) | [Play Store](https://play.google.com/store/apps/details?id=bullet.chess.trainer&hl=en) | [Join](https://discord.gg/hDCtJea8ee) |
 
 ---
 
@@ -76,12 +76,12 @@ Each product runs its own structured Discord server with native onboarding, role
 
 ## Selected Engineering & Earlier Work
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **LabShare** | Collaborative lab-solution sharing platform with OTP auth, device-bound sessions, and markdown comments. | TypeScript · Next.js 16 · Supabase | [Live](https://lab-share.vercel.app) · [Repo](https://github.com/TryOmar/LabShare) |
-| **TryOmar-CP-Reference** | Competitive programming algorithms, data structures, and contest templates. | C++ · LaTeX | [Repo](https://github.com/TryOmar/TryOmar-CP-Reference) |
-| **Al Dalal / Qiasat Aradi** | Land measurement and unit conversion toolkit built for Egyptian farmers. | JavaScript · Android | [Play Store](https://play.google.com/store/apps/details?id=aplic3397443.dei) · [Web](https://tryomar.github.io/qiasat-aradi/) · [Repo](https://github.com/TryOmar/qiasat-aradi) |
-| **ShellX** | Console shell simulation demonstrating OOP file management and command execution. | C# | [Repo](https://github.com/TryOmar/ShellX) |
+| Project | Description | Web | Store | Code |
+| :--- | :--- | :---: | :---: | :---: |
+| **LabShare** | Collaborative lab-solution sharing platform with OTP auth, device-bound sessions, and markdown comments.<br><sub>TypeScript · Next.js 16 · Supabase</sub> | [Live](https://lab-share.vercel.app) | - | [Repo](https://github.com/TryOmar/LabShare) |
+| **TryOmar-CP-Reference** | Competitive programming algorithms, data structures, and contest templates.<br><sub>C++ · LaTeX</sub> | - | - | [Repo](https://github.com/TryOmar/TryOmar-CP-Reference) |
+| **Al Dalal / Qiasat Aradi** | Land measurement and unit conversion toolkit built for Egyptian farmers.<br><sub>JavaScript · Android</sub> | [Live](https://tryomar.github.io/qiasat-aradi/) | [Play Store](https://play.google.com/store/apps/details?id=aplic3397443.dei) | [Repo](https://github.com/TryOmar/qiasat-aradi) |
+| **ShellX** | Console shell simulation demonstrating OOP file management and command execution.<br><sub>C#</sub> | - | - | [Repo](https://github.com/TryOmar/ShellX) |
 
 ---
 
