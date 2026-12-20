@@ -1,102 +1,145 @@
-# Hi, I'm Omar Abdelrahman
+<div align="center">
 
-<div align="left">
+# Omar Abdelrahman
 
-⚡ **Computer Science Student** | ⚙️ **Problem Solver** | 📘 **Continuous Learner**
+**Software Engineer · Founder of AmeerJoy · Egypt**
 
-> 🔨 Crafting impactful software solutions
-> 
-> 📌 Dedicated to knowledge sharing and collaboration
+Building free, ad-free, local-first software across Android, Web, Windows, and Chrome.
+Every flagship product ships with its own live site, privacy policy, and Discord community.
 
-### 🔗 Let's Connect! 
-Open for technical discussions and project collaborations:
+[![Website](https://img.shields.io/badge/Portfolio-ameerjoy.tech-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://www.ameerjoy.tech/)
+[![Discord HQ](https://img.shields.io/badge/Discord-AmeerJoy%20HQ-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/54JrhCmmNs)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Developer-10B981?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=4995882925966510970)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-TryOmar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TryOmar)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:TryOmarAbbas@gmail.com)
+[![Sponsor](https://img.shields.io/badge/Sponsor-Support-DB61A2?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TryOmar)
 
-<div align="left">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://tryomar.me/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:TryOmarAbbas@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TryOmar)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/TryOmar/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/TryOmar)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@TryOmar)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white)](https://behance.net/TryOmar)
-[![MonkeyType](https://img.shields.io/badge/MonkeyType-2D2D2D?style=flat&logo=monkeytype&logoColor=white)](https://monkeytype.com/profile/TryOmar)
-[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat&logo=google-play&logoColor=white)](https://play.google.com/store/apps/dev?id=4995882925966510970)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/tryomar)
+[Codeforces](https://codeforces.com/profile/TryOmar) · [LeetCode](https://leetcode.com/u/TryOmar/) · [Monkeytype](https://monkeytype.com/profile/TryOmar) · [Medium](https://medium.com/@TryOmar) · [Dev.to](https://dev.to/TryOmar) · [My Journey](https://omar-journey.vercel.app/)
 
 </div>
 
 ---
 
-</div>
+## Flagship Products (AmeerJoy Ecosystem)
 
-# 🔧 Technical Skills
+### Open-Source Products
 
-| Category | Technologies |
-|----------|--------------|
-| **Programming Languages** | ![C/C++](https://img.shields.io/badge/-C/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)  ![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) ![AutoHotkey](https://img.shields.io/badge/-AutoHotkey-334455?style=flat&logo=autohotkey&logoColor=white) ![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white) |
-| **Web Technologies** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next-dot-js&logoColor=white) ![ASP.NET MVC](https://img.shields.io/badge/-ASP.NET%20MVC-5C2D91?style=flat&logo=dot-net&logoColor=white) ![jQuery](https://img.shields.io/badge/-jQuery-0769AD?style=flat&logo=jquery&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node-dot-js&logoColor=white) |
-| **Markup and Data Languages** | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat&logo=markdown&logoColor=white) ![JSON](https://img.shields.io/badge/-JSON-000000?style=flat&logo=json&logoColor=white) ![XML](https://img.shields.io/badge/-XML-8A2BE2?style=flat&logo=xml&logoColor=white) |
-| **Database Technologies** | ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat&logo=sqlite&logoColor=white) |
-| **Deployment Platforms** | ![MongoDB Atlas](https://img.shields.io/badge/-MongoDB%20Atlas-47A248?style=flat&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-181717?style=flat&logo=github&logoColor=white) ![Google Play](https://img.shields.io/badge/-Google%20Play-34A853?style=flat&logo=google-play&logoColor=white) |
-| **Documentation Stack** | ![GitBook](https://img.shields.io/badge/-GitBook-3884FF?style=flat&logo=gitbook&logoColor=white) ![Overleaf](https://img.shields.io/badge/-Overleaf-47A141?style=flat&logo=overleaf&logoColor=white) ![Obsidian](https://img.shields.io/badge/-Obsidian-483699?style=flat&logo=obsidian&logoColor=white) ![Notion](https://img.shields.io/badge/-Notion-000000?style=flat&logo=notion&logoColor=white) ![Microsoft Office](https://img.shields.io/badge/-Microsoft%20Office-D83B01?style=flat&logo=microsoft-office&logoColor=white) ![Google Docs](https://img.shields.io/badge/-Google%20Docs-4285F4?style=flat&logo=google-docs&logoColor=white) |
-| **Integrated Development Environments (IDEs)** |  ![Vim](https://img.shields.io/badge/-Vim-019733?style=flat&logo=vim&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Visual Studio](https://img.shields.io/badge/-Visual%20Studio-5C2D91?style=flat&logo=visual-studio&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat&logo=intellij-idea&logoColor=white) ![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat&logo=android-studio&logoColor=white) ![PyCharm](https://img.shields.io/badge/-PyCharm-000000?style=flat&logo=pycharm&logoColor=white) ![CLion](https://img.shields.io/badge/-CLion-000000?style=flat&logo=clion&logoColor=white) |
-| **Blogs** | [![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=flat&logo=dev.to&logoColor=white)](https://dev.to/TryOmar) [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@TryOmar) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/TryOmar/) [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/TryOmar) |
-</div>
+| Product | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **CryptoX** | Classical ciphers, LSB image steganography, secure generators, and trivia. | Kotlin · Android · Web | [Play Store](https://play.google.com/store/apps/details?id=com.omar.cryptox&hl=en) · [Web](https://cryptox-x.vercel.app/) · [Demo](https://youtu.be/sdryW-rBB_4) · [Repo](https://github.com/TryOmar/CryptoX) · [Discord](https://discord.gg/p7ccrzb8jM) |
+| **Pray Then Play** | Salah first, gaming second. Tracks prayer times alongside match durations. | Flutter · Android · Windows | [Web](https://pray-then-play.vercel.app/) · [Releases](https://github.com/TryOmar/pray-then-play/releases) · [Repo](https://github.com/TryOmar/pray-then-play) · [Discord](https://discord.gg/mXbwVSAqq2) |
+| **SpeakTip** | Real-time English speaking coach in an offline browser studio and Windows desktop app. | TypeScript · Next.js · Python · Whisper | [Web](https://speaktip.vercel.app/) · [Repo](https://github.com/TryOmar/speaktip) · [Discord](https://discord.gg/g299X7QjFk) |
+| **Listenify** | Real-time speech transcription PWA with AI-assisted language learning tools. | TypeScript · React · Vite | [Web](https://listenify-live.vercel.app/) · [Repo](https://github.com/TryOmar/Listenify) · [Discord](https://discord.gg/c3pxrhTCAB) |
+| **Quick Blur for Netflix** | One-key privacy blur, subtitle hide, and solid dark cover for Netflix. | TypeScript · WXT · React · Userscript | [Web](https://tryomar.github.io/netflix-quick-blur/) · [Repo](https://github.com/TryOmar/netflix-quick-blur) · [Discord](https://discord.gg/W6Q5bJ4rGz) |
+| **ShadowSpeak** | Arabic (RTL) and English (LTR) pronunciation shadowing with in-browser recording. | JavaScript · Web Speech API | [Web](https://tryomar.github.io/ShadowSpeak/) · [Repo](https://github.com/TryOmar/ShadowSpeak) · [Discord](https://discord.gg/tcbEqssNUd) |
+| **Focus Blur** | Fast, 100% local browser photo editor for selective background blur and censoring. | JavaScript · Canvas | [Web](https://focusblur.vercel.app/) · [Repo](https://github.com/TryOmar/Focus-Blur) |
+| **Falcon Mod** | Minecraft 1.20.x Fabric mod automating Box PvP shops, trading, and inventory sorting. | Java · Fabric · Gradle | [Releases](https://github.com/TryOmar/falcon-mod/releases) · [Repo](https://github.com/TryOmar/falcon-mod) · [Discord](https://discord.gg/ksEzkxmXeK) |
+| **Insults Bot** | Discord bot detecting English and Arabic insults with blame logs and leaderboards. | TypeScript · Prisma · Discord.js | [Repo](https://github.com/TryOmar/Insults) · [Discord](https://discord.gg/GFMFzn8BxY) |
 
+### Live Store Products (Source Private)
 
-> 🌐 Check out my portfolio:
-> 
-> [![Portfolio](https://img.shields.io/badge/My_Portfolio-Visit-4285F4?style=flat&logo=googlechrome&logoColor=white)](https://tryomar.me/)
-> 
-> 🌱 Explore my posts and solutions journey in one place:
-> 
-> [![Journey](https://img.shields.io/badge/My_Journey-Visit-4285F4?style=flat&logo=vercel&logoColor=white)](https://omar-journey.vercel.app/)
+| Product | What it does | Platform | Links |
+| :--- | :--- | :--- | :--- |
+| **ClickVocab** | Click any YouTube or Netflix subtitle word for contextual meanings, Arabic translations, and flashcards. | Chrome Extension · Web | [Chrome Web Store](https://chromewebstore.google.com/detail/keplpagffnnnehjecnbjbomglcakgfka) · [Web](https://clickvocab.vercel.app/) · [Discord](https://discord.gg/KfbcJvvcwR) |
+| **Chess Speed** | Timed piece-speed drills, puzzle trainer, opening sets, and Lichess sync for bullet and blitz. | Android · Web | [Play Store](https://play.google.com/store/apps/details?id=bullet.chess.trainer&hl=en) · [Web](https://chess-speed-web.vercel.app/) · [Discord](https://discord.gg/hDCtJea8ee) |
 
 ---
 
-## 📊 GitHub Stats
+## Joy Ecosystem Discord Network
 
+Each product runs its own structured Discord server with native onboarding, role hierarchy, release announcements via direct follow mesh, and live GitHub devlog feeds across **12 public communities**.
 
+- **AmeerJoy HQ:** Central creator hub for release notes, devlogs, commissions, and cross-product updates -> [discord.gg/54JrhCmmNs](https://discord.gg/54JrhCmmNs)
+- **Black:** General tech, problem solving, study groups, and creator discussions -> [discord.gg/2fQSdmNsRC](https://discord.gg/2fQSdmNsRC)
 
-<div style="display: flex; gap: 2%;">
-  <picture style="width: 70%;">
-    <source srcset="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&theme=github_dark&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)"/>
-    <source srcset="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&bg_color=00000000&text_color=58a6ff&hide_border=true" media="(prefers-color-scheme: light)"/>
-    <img src="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&bg_color=00000000&text_color=58a6ff&hide_border=true"/>
+<details>
+<summary><strong>View all 12 Discord communities</strong></summary>
+
+| Server | Focus | Invite |
+| :--- | :--- | :--- |
+| **AmeerJoy HQ** | Creator hub, releases, and commissions | [discord.gg/54JrhCmmNs](https://discord.gg/54JrhCmmNs) |
+| **Pray Then Play** | Salah and gaming balance | [discord.gg/mXbwVSAqq2](https://discord.gg/mXbwVSAqq2) |
+| **CryptoX** | Cryptography and steganography | [discord.gg/p7ccrzb8jM](https://discord.gg/p7ccrzb8jM) |
+| **SpeakTip** | English speaking practice | [discord.gg/g299X7QjFk](https://discord.gg/g299X7QjFk) |
+| **Listenify** | Real-time transcription and translation | [discord.gg/c3pxrhTCAB](https://discord.gg/c3pxrhTCAB) |
+| **ShadowSpeak** | Pronunciation shadowing (EN / AR) | [discord.gg/tcbEqssNUd](https://discord.gg/tcbEqssNUd) |
+| **Quick Blur for Netflix** | Privacy blur extension and userscript | [discord.gg/W6Q5bJ4rGz](https://discord.gg/W6Q5bJ4rGz) |
+| **ClickVocab** | YouTube and Netflix subtitle learning | [discord.gg/KfbcJvvcwR](https://discord.gg/KfbcJvvcwR) |
+| **Chess Speed** | Bullet and blitz chess training | [discord.gg/hDCtJea8ee](https://discord.gg/hDCtJea8ee) |
+| **Falcon Mod** | Minecraft Box PvP Fabric mod | [discord.gg/ksEzkxmXeK](https://discord.gg/ksEzkxmXeK) |
+| **Insults Bot** | Fun Discord moderation bot | [discord.gg/GFMFzn8BxY](https://discord.gg/GFMFzn8BxY) |
+| **Black** | General tech and study community | [discord.gg/2fQSdmNsRC](https://discord.gg/2fQSdmNsRC) |
+
+</details>
+
+---
+
+## Selected Engineering & Earlier Work
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **LabShare** | Collaborative lab-solution sharing platform with OTP auth, device-bound sessions, and markdown comments. | TypeScript · Next.js 16 · Supabase | [Live](https://lab-share.vercel.app) · [Repo](https://github.com/TryOmar/LabShare) |
+| **TryOmar-CP-Reference** | Competitive programming algorithms, data structures, and contest templates. | C++ · LaTeX | [Repo](https://github.com/TryOmar/TryOmar-CP-Reference) |
+| **Al Dalal / Qiasat Aradi** | Land measurement and unit conversion toolkit built for Egyptian farmers. | JavaScript · Android | [Play Store](https://play.google.com/store/apps/details?id=aplic3397443.dei) · [Web](https://tryomar.github.io/qiasat-aradi/) · [Repo](https://github.com/TryOmar/qiasat-aradi) |
+| **ShellX** | Console shell simulation demonstrating OOP file management and command execution. | C# | [Repo](https://github.com/TryOmar/ShellX) |
+
+---
+
+## Core Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Kotlin, Dart, Java, Python, C#, C++ |
+| **Web & Extensions** | Next.js, React, Vite, Tailwind CSS, WXT (Chrome MV3), PWA |
+| **Mobile & Desktop** | Flutter, Android SDK, PyQt6, Fabric (Minecraft) |
+| **Backend & Data** | Node.js, Supabase, PostgreSQL, Neon, Drizzle ORM, Prisma, SQLite |
+| **Automation & Tooling** | GitHub Actions, Vercel, Discord API v10, Playwright, Turborepo |
+
+---
+
+## Free, Open Source & Support
+
+- **Free & Local-First:** Flagship tools are free, ad-free, and store personal data locally on your device rather than in a tracking database.
+- **Contributions Welcome:** Have an idea, bug fix, or feature proposal for a public repo? Reach out on [AmeerJoy HQ Discord](https://discord.gg/54JrhCmmNs) first so we can align on scope before large PRs.
+- **Support the Work:** Donations keep these tools free and actively maintained via [GitHub Sponsors](https://github.com/sponsors/TryOmar), [Buy Me a Coffee](https://buymeacoffee.com/tryomar), or [PayPal](https://paypal.me/OmarAbbas905). Supporters can opt in to the Supporters Wall on [ameerjoy.tech](https://www.ameerjoy.tech/) and the `Supporter` Discord role (added manually after donating).
+
+---
+
+## Activity
+
+<div align="center">
+
+<table>
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&theme=github_dark&bg_color=00000000&hide_border=true" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&bg_color=00000000&hide_border=true" />
+        <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=TryOmar&show_icons=true&bg_color=00000000&hide_border=true" height="165" />
+      </picture>
+    </td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&langs_count=8&exclude_repo=TryOmar&theme=github_dark&bg_color=00000000&hide_border=true" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&langs_count=8&exclude_repo=TryOmar&bg_color=00000000&hide_border=true" />
+        <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&langs_count=8&exclude_repo=TryOmar&bg_color=00000000&hide_border=true" height="165" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=TryOmar&theme=github-dark-blue&background=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=TryOmar&background=00000000&hide_border=true" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=TryOmar&background=00000000&hide_border=true" />
   </picture>
-
-  <picture style="width: 28%;">
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&theme=github_dark&bg_color=00000000&hide_border=true&langs_count=10" media="(prefers-color-scheme: dark)"/>
-    <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&bg_color=00000000&text_color=58a6ff&hide_border=true&langs_count=10" media="(prefers-color-scheme: light)"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TryOmar&layout=compact&bg_color=00000000&text_color=58a6ff&hide_border=true&langs_count=10"/>
-  </picture>
-</div>
-
-
-### My Latest Projects (2024/2025)
-
-| Project | Description | Links |
-|---------|-------------|-------|
-| **Listenify** | Real-time multilingual speech translation. `React` `Speech Recognition` `AI` | [Live Demo](https://listenify-live.vercel.app/) |
-| **QuizatAI** | Dynamic AI-generated multiple-choice questions. `jQuery` `MongoDB` `AI` | [Live Demo](https://tryomar.github.io/QuizatAI/) |
-| **GPA Calculator** | Academic performance tracking tool. `Vanilla HTML` | [Live Demo](https://tryomar.github.io/gpa-calc/) |
-| **CryptoX** | Mobile security toolkit for `cryptography` and `steganography`. `Kotlin` | [Google Play](https://play.google.com/store/apps/details?id=com.omar.cryptox) |
-| **Al Dalal** | Agricultural land management app. | [Google Play](https://play.google.com/store/apps/details?id=aplic3397443.dei) |
-| **Todo-Abbas** | Simple task management app. `Java` `SQLite` | [GitHub](https://github.com/TryOmar/todo-abbas) |
-
----
-
-## 🐍 Commits Sneak Peek
-
-<picture width="100%">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake-dark.svg" width="100%" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake.svg" width="100%" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake.svg" width="100%" />
-</picture>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TryOmar&theme=transparent&hide_border=true" alt="GitHub Streak">
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/TryOmar/TryOmar/output/github-snake.svg" width="100%" />
+</picture>
 
+</div>
