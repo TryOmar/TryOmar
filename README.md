@@ -164,36 +164,11 @@
 
 ## Tech Stack
 
-<p>
-  <strong>Mobile &amp; Desktop</strong><br />
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=F0F6FC" />
-  <img alt="Dart" src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=F0F6FC" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=F0F6FC" />
-  <img alt="Android" src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=F0F6FC" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=F0F6FC" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=F0F6FC" />
-  <img alt="PyQt6" src="https://img.shields.io/badge/PyQt6-161B22?style=flat-square&logo=qt&logoColor=F0F6FC" />
-</p>
-
-<p>
-  <strong>Frontend &amp; Web</strong><br />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=F0F6FC" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F0F6FC" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=F0F6FC" />
-  <img alt="React" src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=F0F6FC" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=F0F6FC" />
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=F0F6FC" />
-</p>
-
-<p>
-  <strong>Backend &amp; Infra</strong><br />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=F0F6FC" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=F0F6FC" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=F0F6FC" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=F0F6FC" />
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=F0F6FC" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=F0F6FC" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+  <img alt="Tech Stack: Mobile and Desktop (Flutter, Dart, Kotlin, Android, Java, Python, PyQt6), Frontend and Web (TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS), Backend and Infra (Node.js, PostgreSQL, Supabase, Prisma, Vercel, GitHub Actions)" src="./assets/tech-stack-dark.svg" width="100%" />
+</picture>
 
 <br />
 
