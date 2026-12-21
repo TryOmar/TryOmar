@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="364" viewBox="0 0 1200 364" role="img" aria-label="Experience, Education, Competitive Programming, and Mentoring Highlights">
+  <defs><clipPath id="ovClip"><rect x="0.75" y="0.75" width="1198.5" height="362.5" rx="14"/></clipPath></defs>
+  <g clip-path="url(#ovClip)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1200" height="364" fill="#0D1117"/>
+    <line x1="600" y1="24" x2="600" y2="298" stroke="#21262D" stroke-width="1"/>
+    <rect x="0" y="312" width="1200" height="52" fill="#161B22"/>
+    <line x1="0" y1="312" x2="1200" y2="312" stroke="#21262D" stroke-width="1"/>
+    <circle cx="44" cy="43" r="3.5" fill="#E63946"/>
+    <text x="56" y="47" font-size="12" font-weight="700" letter-spacing="1.4" fill="#E63946">ENGINEERING &amp; EDUCATION</text>
+    <circle cx="644" cy="43" r="3.5" fill="#E63946"/>
+    <text x="656" y="47" font-size="12" font-weight="700" letter-spacing="1.4" fill="#E63946">COMPETITIVE PROGRAMMING &amp; MENTORING</text>
+    <text x="40" y="88" font-size="16" font-weight="600" fill="#F0F6FC">Freelance Software Engineer</text>
+    <text x="40" y="110" font-size="13.5" fill="#8B949E">Upwork &amp; Mostaql · 20+ completed projects · 100% client satisfaction</text>
+    <rect x="478" y="72" width="82" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="518.8" y="87" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2026-Now</text>
+    <line x1="40" y1="122" x2="560" y2="122" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="40" y="146" font-size="16" font-weight="600" fill="#F0F6FC">ITI 9-Month Track (BI &amp; CRM)</text>
+    <text x="40" y="168" font-size="13.5" fill="#8B949E">Full-stack .NET / Angular · Dynamics 365 CRM &amp; Power BI</text>
+    <rect x="470" y="130" width="90" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="514.9" y="145" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2025-2026</text>
+    <line x1="40" y1="180" x2="560" y2="180" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="40" y="204" font-size="16" font-weight="600" fill="#F0F6FC">B.Sc. Software Engineering</text>
+    <text x="40" y="226" font-size="13.5" fill="#8B949E">Assiut University · GPA 3.76/4.00 (Honors) · Ranked #2 in class</text>
+    <rect x="470" y="188" width="90" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="514.9" y="203" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2021-2025</text>
+    <line x1="40" y1="238" x2="560" y2="238" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="40" y="262" font-size="16" font-weight="600" fill="#F0F6FC">Integration Engineer Intern</text>
+    <text x="40" y="284" font-size="13.5" fill="#8B949E">Ejada · 10+ WSO2 API flows (REST/XML/WSDL) &amp; 50+ Oracle SQL queries</text>
+    <rect x="504" y="246" width="56" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="532.0" y="261" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2024</text>
+    <text x="640" y="88" font-size="16" font-weight="600" fill="#F0F6FC">Codeforces Specialist</text>
+    <text x="640" y="110" font-size="13.5" fill="#8B949E">Problems solved across CF &amp; LeetCode · 10+ technical blog articles</text>
+    <rect x="1093" y="72" width="67" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="1126.6" y="87" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2,000+</text>
+    <line x1="640" y1="122" x2="1160" y2="122" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="640" y="146" font-size="16" font-weight="600" fill="#F0F6FC">ECPC Qualifications</text>
+    <text x="640" y="168" font-size="13.5" fill="#8B949E">#10 Assiut / #21 overall (2022) · #38 of 238 teams (2023)</text>
+    <rect x="1070" y="130" width="90" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="1114.9" y="145" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2022-2023</text>
+    <line x1="640" y1="180" x2="1160" y2="180" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="640" y="204" font-size="16" font-weight="600" fill="#F0F6FC">Problem Solving Coach · EOI</text>
+    <text x="640" y="226" font-size="13.5" fill="#8B949E">Coached 30+ juniors in DSA · 6 qualified for national finals</text>
+    <rect x="1078" y="188" width="82" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="1118.8" y="203" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2022-Now</text>
+    <line x1="640" y1="238" x2="1160" y2="238" stroke="#21262D" stroke-width="0.75" opacity="0.7"/>
+    <text x="640" y="262" font-size="16" font-weight="600" fill="#F0F6FC">Problem Solving Mentor · ICPC</text>
+    <text x="640" y="284" font-size="13.5" fill="#8B949E">ICPC Assiut · 100+ students · 80+ sessions · 40+ video tutorials</text>
+    <rect x="1078" y="246" width="82" height="22" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="1118.8" y="261" text-anchor="middle" font-size="11.5" font-weight="600" fill="#8B949E">2022-Now</text>
+    <text x="600" y="343" text-anchor="middle" font-size="12.5" font-weight="500" fill="#8B949E">DEPI Full-Stack MERN Graduate   ·   GDG Assiut Event Coordinator (500+ attendees)   ·   Enactus AU HR   ·   150 WPM Monkeytype</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="362.5" rx="14" fill="none" stroke="#30363D" stroke-width="1.25"/>
+</svg>

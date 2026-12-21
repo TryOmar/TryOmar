@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Omar Abdelrahman - Founder of AmeerJoy Independent Product Studio" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Omar Abdelrahman - Software Engineer, Competitive Programmer, and Founder of AmeerJoy" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -12,7 +12,7 @@
   <a href="https://www.ameerjoy.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-website-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-website-light.svg" /><img alt="ameerjoy.tech" src="./assets/pills/cta-website-dark.svg" height="32" align="absmiddle" /></picture></a> <a href="https://discord.gg/54JrhCmmNs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-discord-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-discord-light.svg" /><img alt="Discord HQ" src="./assets/pills/cta-discord-dark.svg" height="32" align="absmiddle" /></picture></a> <a href="https://play.google.com/store/apps/dev?id=4995882925966510970"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-play-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-play-light.svg" /><img alt="Google Play" src="./assets/pills/cta-play-dark.svg" height="32" align="absmiddle" /></picture></a> <a href="https://www.linkedin.com/in/TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/pills/cta-linkedin-dark.svg" height="32" align="absmiddle" /></picture></a> <a href="mailto:TryOmarAbbas@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-email-light.svg" /><img alt="Email" src="./assets/pills/cta-email-dark.svg" height="32" align="absmiddle" /></picture></a> <a href="https://github.com/sponsors/TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/cta-sponsor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/cta-sponsor-light.svg" /><img alt="Sponsor" src="./assets/pills/cta-sponsor-dark.svg" height="32" align="absmiddle" /></picture></a>
 </p>
 
-<p><sub><strong>12+ Shipped Products</strong> &nbsp;·&nbsp; <strong>2 Play Store Apps</strong> &nbsp;·&nbsp; <strong>Chrome Extension</strong> &nbsp;·&nbsp; <strong>12 Discord Communities</strong></sub></p>
+<p><sub><strong>2,000+ Problems Solved</strong> &nbsp;·&nbsp; <strong>130+ Students Mentored</strong> &nbsp;·&nbsp; <strong>20+ Client Projects</strong> &nbsp;·&nbsp; <strong>12+ Shipped Products</strong></sub></p>
 <p>
   <a href="https://codeforces.com/profile/TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/codeforces-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/codeforces-light.svg" /><img alt="Codeforces" src="./assets/pills/codeforces-dark.svg" height="22" align="absmiddle" /></picture></a> <a href="https://leetcode.com/u/TryOmar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/leetcode-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/leetcode-light.svg" /><img alt="LeetCode" src="./assets/pills/leetcode-dark.svg" height="22" align="absmiddle" /></picture></a> <a href="https://monkeytype.com/profile/TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/monkeytype-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/monkeytype-light.svg" /><img alt="Monkeytype" src="./assets/pills/monkeytype-dark.svg" height="22" align="absmiddle" /></picture></a> <a href="https://medium.com/@TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/medium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/medium-light.svg" /><img alt="Medium" src="./assets/pills/medium-dark.svg" height="22" align="absmiddle" /></picture></a> <a href="https://dev.to/TryOmar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/devto-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/devto-light.svg" /><img alt="Dev.to" src="./assets/pills/devto-dark.svg" height="22" align="absmiddle" /></picture></a> <a href="https://omar-journey.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pills/my-journey-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/pills/my-journey-light.svg" /><img alt="My Journey" src="./assets/pills/my-journey-dark.svg" height="22" align="absmiddle" /></picture></a>
 </p>
@@ -21,7 +21,17 @@
 
 <br />
 
-## Flagship Spotlight
+## Experience & Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+  <img alt="Experience, Education, Competitive Programming, and Mentoring Highlights" src="./assets/overview-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+## Selected Products (AmeerJoy)
 
 <table>
   <tr>
