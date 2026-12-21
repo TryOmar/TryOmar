@@ -151,7 +151,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
-  <img alt="Tech Stack: Mobile and Desktop (Flutter, Dart, Kotlin, Android, Java, Python, PyQt6), Frontend and Web (TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS), Backend and Infra (Node.js, PostgreSQL, Supabase, Prisma, Vercel, GitHub Actions)" src="./assets/tech-stack-dark.svg" width="100%" />
+  <img alt="Tech Stack: Mobile and Desktop (Flutter, Dart, Kotlin, Android, Java, Python, PyQt6, C++), Frontend and Web (TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Chrome MV3, Turborepo), Backend and Infra (Node.js, PostgreSQL, Supabase, Prisma, Drizzle ORM, SQLite, Vercel, GitHub Actions)" src="./assets/tech-stack-dark.svg" width="100%" />
 </picture>
 
 <br />
