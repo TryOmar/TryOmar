@@ -2,9 +2,9 @@
 
 <a href="https://www.ameerjoy.tech/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
-    <img alt="Omar Abdelrahman - Software Engineer, Competitive Programmer, and Founder of AmeerJoy" src="./assets/hero-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3" />
+    <img alt="Omar Abdelrahman - Software Engineer, Competitive Programmer, and Founder of AmeerJoy" src="./assets/hero-dark.svg?v=3" width="100%" />
   </picture>
 </a>
 
@@ -18,8 +18,6 @@
 </p>
 
 </div>
-
-<br />
 
 ## Experience & Highlights
 
